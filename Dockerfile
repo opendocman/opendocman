@@ -1,4 +1,4 @@
-FROM php:8.2.35-apache
+FROM php:8.4.27-apache
 MAINTAINER Logical Arts, LLC <info@logicalarts.net>
 
 ENV APACHE_DOCUMENT_ROOT /var/www/html/public

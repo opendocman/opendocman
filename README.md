@@ -17,7 +17,7 @@ Features
 - GPL 2.0
 
 # Technologies
-- PHP 8.2
+- PHP 8.4
 - Database: MySQL 8+, MariaDB 10.0+
 - PHP Capable web server
 
