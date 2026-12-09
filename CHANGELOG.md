@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.11.0-release](https://github.com/opendocman/opendocman/compare/v2.10.0-release...v2.11.0-release) (2026-12-09)
+
+
+### Features
+
+* restore UDF management list with delete ([#444](https://github.com/opendocman/opendocman/issues/444)) ([f659c36](https://github.com/opendocman/opendocman/commit/f659c369cb3f9377935e146935e015ead154686a))
+* type-based UDF help sections on add and edit forms ([#443](https://github.com/opendocman/opendocman/issues/443)) ([6f29a47](https://github.com/opendocman/opendocman/commit/6f29a4714b0cce7d2bcc0aa5d68bb87bb3bd0975))
+
+
+### Bug Fixes
+
+* bump Docker base image to php:8.4.27-apache ([#449](https://github.com/opendocman/opendocman/issues/449)) ([29a5a70](https://github.com/opendocman/opendocman/commit/29a5a70632d211c5b94cea347acdd570edf8f181))
+
 ## [2.10.0-release](https://github.com/opendocman/opendocman/compare/v2.9.0-release...v2.10.0-release) (2026-08-27)
 
 
